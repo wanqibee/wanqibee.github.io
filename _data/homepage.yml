@@ -19,30 +19,26 @@ research:
 published:
 - title_en: 'The Efficacy of Writing and the Use and Disuse of the Brush: Literati Aspirations from Han–Wei Brush Inscriptions and Rhapsodies to Tang Object Biographies'
   title_zh: 书写之功与毛笔的用舍——汉魏笔铭笔赋至唐代器物传的文士寄托
-  journal_en: Zhongguo Wenhua Luncong (中国文化论丛)
-  journal_zh: 《中国文化论丛》
+  journal: 《中国文化论丛》
   year: null
   detail_en: null
   detail_zh: null
 - title_en: 'Ming Poems on Reading Song History: A Study of Liechao Shiji from the Perspective of the History of Reading'
-  title_zh: 阅读史视域下明人的“读宋史诗”——以〈列朝诗集〉为例
-  journal_en: Aomen Wenxian Xinxi Xuekan (澳门文献信息学刊)
-  journal_zh: 《澳门文献信息学刊》
+  title_zh: 阅读史视域下明人的“读宋史诗”——以《列朝诗集》为例
+  journal: 《澳门文献信息学刊》
   year: 2025
   detail_en: 2025, No. 2 (Issue 36)
   detail_zh: 2025年第2期（总第36期）
-- title_en: 'Honoring Texts and Studying Antiquity: Marking Fifteen Years of Aomen Wenxian Xinxi Xuekan'
+- title_en: 'Honoring Texts and Studying Antiquity: Marking Fifteen Years of 《澳门文献信息学刊》'
   title_zh: 右文稽古，风雨兼程——记《澳门文献信息学刊》问世十五周年
-  journal_en: Guowen Tiandi (国文天地)
-  journal_zh: 《国文天地》
+  journal: 《国文天地》
   year: 2025
   detail_en: Vol. 41, No. 1
   detail_zh: 第41卷第1期
 submitted:
 - title_en: 'Evidence-Based Knowledge Graph Construction and Knowledge Discovery for Parallel Accounts in Historical Texts: A Case Study of Hou Hanshu and Sanguozhi'
-  title_zh: 史书互见的证据型知识图谱构建与知识发现——以〈后汉书〉〈三国志〉为例
-  journal_en: Library Tribune
-  journal_zh: 《图书馆论坛》
+  title_zh: 史书互见的证据型知识图谱构建与知识发现——以《后汉书》《三国志》为例
+  journal: 《图书馆论坛》
   indexing:
   - en: CSSCI
     zh: CSSCI来源期刊
@@ -54,9 +50,8 @@ submitted:
     zh: AMI核心
     url: https://lib.haust.edu.cn/info/1810/7088.htm
 - title_en: Edition Lineages and Overseas Transmission of the Zhongjing
-  title_zh: 〈忠经〉的版本系统与域外流播
-  journal_en: Chinese Books and Sinology
-  journal_zh: 《汉籍与汉学》
+  title_zh: 《忠经》的版本系统与域外流播
+  journal: 《汉籍与汉学》
   indexing:
   - en: CSSCI (Collected Series)
     zh: CSSCI来源集刊
