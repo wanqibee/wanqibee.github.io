@@ -7,6 +7,7 @@ on:
 
 jobs:
   build:
+    if: ${{ vars.ENABLE_GOOGLE_SCHOLAR == 'true' }}
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v2
