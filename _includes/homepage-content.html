@@ -26,8 +26,8 @@
       <div class="publication-meta"><span class="publication-year">{% if paper.year %}{{ paper.year }}{% else %}<span data-i18n="published">Published</span>{% endif %}</span></div>
       <h3><span data-language="en" lang="en">{{ paper.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ paper.title_zh }}</span></h3>
       <p class="original-title" data-language="en" lang="zh-CN">{{ paper.title_zh }}</p>
-      <p data-language="en" lang="en"><em>{{ paper.journal_en }}</em>{% if paper.detail_en %} · {{ paper.detail_en }}{% endif %}</p>
-      <p data-language="zh" lang="zh-CN" hidden>{{ paper.journal_zh }}{% if paper.detail_zh %}，{{ paper.detail_zh }}{% endif %}。</p>
+      <p data-language="en" lang="en"><span lang="zh-CN">{{ paper.journal }}</span>{% if paper.detail_en %} · {{ paper.detail_en }}{% endif %}</p>
+      <p data-language="zh" lang="zh-CN" hidden>{{ paper.journal }}{% if paper.detail_zh %}，{{ paper.detail_zh }}{% endif %}。</p>
     </li>
     {% endfor %}
   </ul>
@@ -38,7 +38,7 @@
       <div class="publication-meta"><span class="review-status" data-i18n="submitted">Under review</span></div>
       <h3><span data-language="en" lang="en">{{ paper.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ paper.title_zh }}</span></h3>
       <p class="original-title" data-language="en" lang="zh-CN">{{ paper.title_zh }}</p>
-      <p><span data-language="en" lang="en"><span data-i18n="submittedTo">Submitted to</span> <em>{{ paper.journal_en }}</em></span><span data-language="zh" lang="zh-CN" hidden>在投{{ paper.journal_zh }}。</span></p>
+      <p><span data-language="en" lang="en"><span data-i18n="submittedTo">Submitted to</span> <span lang="zh-CN">{{ paper.journal }}</span></span><span data-language="zh" lang="zh-CN" hidden>在投{{ paper.journal }}。</span></p>
       <div class="journal-indexing">
         <span class="indexing-label" data-i18n="journalIndexing">Journal indexing:</span>
         {% for index in paper.indexing %}<a class="indexing-badge" href="{{ index.url }}" target="_blank" rel="noopener noreferrer"><span data-language="en" lang="en">{{ index.en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ index.zh }}</span></a>{% endfor %}
