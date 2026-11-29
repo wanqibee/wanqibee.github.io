@@ -1,33 +1,23 @@
----
-layout: compress
----
-
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{{ site.lang | default: 'zh-CN' }}">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
-
   <body>
-
-    {% include browser-upgrade.html %}
+    <a class="skip-link" href="#main">跳至正文</a>
     {% include masthead.html %}
-
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
+    <main id="main" class="site-main">
+      <aside class="profile-sidebar" aria-label="个人信息">
+        {% include author-profile.html %}
+      </aside>
+      <article class="page-content">
+        {{ content }}
+        <footer class="page-footer">
+          <span>© {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+          <span>基于 <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">AcadHomepage</a></span>
+        </footer>
       </article>
-    </div>
-
-    {% include scripts.html %}
-
+    </main>
   </body>
 </html>
