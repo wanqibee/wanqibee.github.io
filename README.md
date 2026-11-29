@@ -1,43 +1,35 @@
-# 毕婉琪的学术主页
+# Wanqi Bi · Academic Homepage
 
-基于 [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) 的 Jekyll 学术主页。
+Bilingual academic homepage based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io).
 
-## 内容维护
+- Website: https://wanqibee.github.io/
+- Default language: English. Use the top-right button to switch to Chinese.
+- Chinese link: https://wanqibee.github.io/?lang=zh
+- Profile, publications, projects and conference participation: `_data/homepage.yml`.
+- Layout: `_includes/homepage-content.html`, `_includes/author-profile.html` and `_includes/masthead.html`.
+- Styling and language switch: `assets/css/homepage.css` and `assets/js/language.js`.
 
-- `_pages/about.md`：个人简介、研究方向、学术成果、项目经历和联系方式。
-- `_config.yml`：网站标题、公开邮箱、语言和发布路径。
-- `_data/navigation.yml`：顶部导航，与正文各节的 `id` 对应。
-- `images/wanqi-bi.jpeg`：从提供的简历提取的个人照片。
-- `assets/css/homepage.css`：中文排版与响应式布局。
+Academic background is described only in About Me. Publications and submitted manuscripts are labeled separately. The year and issue of the article in《中国文化论丛》are left unspecified because they have not been supplied.
 
-教育背景仅在个人简介中简要说明，不设教育经历栏目。未提供论文全文与学术平台链接时，不显示空按钮或示例链接。原始简历不包含在网站中。
+## Publishing
 
-## GitHub Pages
-
-当前仓库为 `BBBbbbeee/wanqibee.github.io`，按项目站点配置：
+The account name is `wanqibee`, and the repository name is `wanqibee.github.io`.
 
 ```yaml
-url: "https://bbbbbbeee.github.io"
-baseurl: "/wanqibee.github.io"
+url: "https://wanqibee.github.io"
+baseurl: ""
+repository: "wanqibee/wanqibee.github.io"
 ```
 
-在仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，发布来源为 **main / (root)**，保存后等待构建完成。具体在线地址以 Pages 显示的地址为准。
+GitHub Pages publishes from `main / (root)`. No custom domain is needed.
 
-仓库名中的 `wanqibee.github.io` 不会自动成为网站域名。若将仓库改名为与 GitHub 用户名对应的 `BBBbbbeee.github.io`，需同时将 `baseurl` 改为空字符串。无需为本次修改更改仓库名。
+## Maintenance sources
 
-## 本地运行
+- [Chaohui He’s official profile](https://rxgdyjy.sdu.edu.cn/info/1145/3359.htm)
+- [Zexun Du’s official profile](https://www.rxgdyjy.sdu.edu.cn/info/1145/3365.htm)
+- [Library Tribune indexing information](https://lib.haust.edu.cn/info/1810/7088.htm)
+- [Chinese Books and Sinology](https://rwskjournals.sdu.edu.cn/kwdh/jkdh/hjyhx.htm)
 
-安装 Ruby 和 Bundler 后运行：
+Google Scholar citation collection remains opt-in via the `ENABLE_GOOGLE_SCHOLAR` repository variable. Forked workflows also need to be enabled in Actions before using that optional feature.
 
-```sh
-bundle install
-bundle exec jekyll serve
-```
-
-以终端显示的本地地址为准。GitHub Pages 会按照原生 Jekyll 流程构建此仓库。
-
-Google Scholar 引用统计默认不启用。如以后需要使用，可添加自己的 Scholar ID，再将仓库变量 `ENABLE_GOOGLE_SCHOLAR` 设置为 `true`。
-
-## 致谢
-
-保留原模板 LICENSE。原模板基于 Minimal Mistakes、AcademicPages 等开源项目。
+The original template license is retained. The source CV is not published.

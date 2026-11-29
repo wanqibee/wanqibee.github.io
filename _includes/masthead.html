@@ -1,13 +1,14 @@
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="site-brand" href="#about" aria-label="毕婉琪的学术主页">
+    <a class="site-brand" href="#about" aria-label="Wanqi Bi’s academic homepage" data-i18n-aria="homeLabel">
       <span class="brand-mark" aria-hidden="true">毕</span>
-      <span>毕婉琪<span class="brand-subtitle">学术主页</span></span>
+      <span><span data-i18n="name">Wanqi Bi</span><span class="brand-subtitle" data-i18n="academicHomepage">Academic Homepage</span></span>
     </a>
-    <nav class="site-navigation" aria-label="主导航">
+    <nav class="site-navigation" aria-label="Main navigation" data-i18n-aria="navigationLabel">
       {% for link in site.data.navigation.main %}
-        <a href="{{ link.url }}">{{ link.title }}</a>
+        <a href="{{ link.url }}" data-i18n="{{ link.key }}">{{ link.title }}</a>
       {% endfor %}
     </nav>
+    <button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to Chinese" aria-pressed="false" hidden>中文</button>
   </div>
 </header>

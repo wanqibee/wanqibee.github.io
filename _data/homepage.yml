@@ -1,0 +1,104 @@
+about:
+  introduction_en: I am <strong>Wanqi Bi (毕婉琪)</strong>, a <strong>PhD student (2024 cohort)</strong> in the <strong>Department of Chinese Language and Literature, Faculty of Arts and Humanities, University of Macau</strong>. I previously pursued master's studies at the <strong>Advanced Institute for Confucian Studies, Shandong University</strong> (2021 cohort), supervised by Professors <a href="https://rxgdyjy.sdu.edu.cn/info/1145/3359.htm" target="_blank" rel="noopener noreferrer">Chaohui He (何朝晖)</a> and <a href="https://www.rxgdyjy.sdu.edu.cn/info/1145/3365.htm" target="_blank" rel="noopener noreferrer">Zexun Du (杜泽逊)</a>.
+  introduction_zh: 我是<strong>毕婉琪</strong>，现为<strong>澳门大学人文学院中国语言文学系2024级博士研究生</strong>，曾于<strong>山东大学儒学高等学院</strong>攻读硕士学位（2021级），硕士阶段师从<a href="https://rxgdyjy.sdu.edu.cn/info/1145/3359.htm" target="_blank" rel="noopener noreferrer">何朝晖</a>、<a href="https://www.rxgdyjy.sdu.edu.cn/info/1145/3365.htm" target="_blank" rel="noopener noreferrer">杜泽逊</a>教授。
+  research_en: My research brings digital humanities into dialogue with Han literature and philology, book history, and the literary study of books. I use knowledge graphs, generative language models, and multi-agent systems to investigate literary and historical texts from the Western and Eastern Han dynasties.
+  research_zh: 我的研究方向包括数字人文、两汉文学与文献学，以及书籍史与书籍文学。我关注数字技术与传统文献研究的结合，运用知识图谱、生成式语言模型、多智能体系统等技术，分析两汉文学与历史典籍。
+research:
+- title_en: Digital Humanities
+  title_zh: 数字人文
+  text_en: Knowledge graphs, generative language models, and multi-agent systems for the study of Han literary and historical texts.
+  text_zh: 运用知识图谱、生成式语言模型、多智能体系统等技术，开展两汉文学与历史典籍研究。
+- title_en: Han Literature & Philology
+  title_zh: 两汉文学与文献学
+  text_en: Close reading and philological inquiry into the literature and textual traditions of the Western and Eastern Han dynasties.
+  text_zh: 以两汉文学及相关文献为研究对象，结合文本细读与文献考辨开展研究。
+- title_en: Book History & Literature
+  title_zh: 书籍史与书籍文学
+  text_en: The production, circulation, and reading of books, and the relationships between books and literary expression.
+  text_zh: 关注书籍的生产、传播与阅读，以及书籍与文学之间的关系。
+published:
+- title_en: 'The Efficacy of Writing and the Use and Disuse of the Brush: Literati Aspirations from Han–Wei Brush Inscriptions and Rhapsodies to Tang Object Biographies'
+  title_zh: 书写之功与毛笔的用舍——汉魏笔铭笔赋至唐代器物传的文士寄托
+  journal_en: Zhongguo Wenhua Luncong (中国文化论丛)
+  journal_zh: 《中国文化论丛》
+  year: null
+  detail_en: null
+  detail_zh: null
+- title_en: 'Ming Poems on Reading Song History: A Study of Liechao Shiji from the Perspective of the History of Reading'
+  title_zh: 阅读史视域下明人的“读宋史诗”——以〈列朝诗集〉为例
+  journal_en: Aomen Wenxian Xinxi Xuekan (澳门文献信息学刊)
+  journal_zh: 《澳门文献信息学刊》
+  year: 2025
+  detail_en: 2025, No. 2 (Issue 36)
+  detail_zh: 2025年第2期（总第36期）
+- title_en: 'Honoring Texts and Studying Antiquity: Marking Fifteen Years of Aomen Wenxian Xinxi Xuekan'
+  title_zh: 右文稽古，风雨兼程——记《澳门文献信息学刊》问世十五周年
+  journal_en: Guowen Tiandi (国文天地)
+  journal_zh: 《国文天地》
+  year: 2025
+  detail_en: Vol. 41, No. 1
+  detail_zh: 第41卷第1期
+submitted:
+- title_en: 'Evidence-Based Knowledge Graph Construction and Knowledge Discovery for Parallel Accounts in Historical Texts: A Case Study of Hou Hanshu and Sanguozhi'
+  title_zh: 史书互见的证据型知识图谱构建与知识发现——以〈后汉书〉〈三国志〉为例
+  journal_en: Library Tribune
+  journal_zh: 《图书馆论坛》
+  indexing:
+  - en: CSSCI
+    zh: CSSCI来源期刊
+    url: https://lib.haust.edu.cn/info/1810/7088.htm
+  - en: PKU Core
+    zh: 北大中文核心
+    url: https://lib.haust.edu.cn/info/1810/7088.htm
+  - en: AMI Core
+    zh: AMI核心
+    url: https://lib.haust.edu.cn/info/1810/7088.htm
+- title_en: Edition Lineages and Overseas Transmission of the Zhongjing
+  title_zh: 〈忠经〉的版本系统与域外流播
+  journal_en: Chinese Books and Sinology
+  journal_zh: 《汉籍与汉学》
+  indexing:
+  - en: CSSCI (Collected Series)
+    zh: CSSCI来源集刊
+    url: https://rwskjournals.sdu.edu.cn/kwdh/jkdh/hjyhx.htm
+projects:
+- title_en: Bibliographical Descriptions of Ming Administrative Compendia
+  title_zh: “明代政书解题”项目
+  category_en: National Social Science Fund of China
+  category_zh: 国家社科基金项目
+  text_en: Collected bibliographical records and wrote descriptive entries on Ming administrative compendia.
+  text_zh: 搜集相关书目，撰写政书解题。
+- title_en: Chinese Rare Books Held in Japan
+  title_zh: “日本藏中国古籍”项目
+  category_en: Commissioned by the National Center for the Preservation and Conservation of Ancient Books
+  category_zh: 国家古籍保护中心委托项目
+  text_en: Catalogued Chinese rare books held at Tohoku University in Japan and prepared bibliographical entries.
+  text_zh: 统计、录入日本东北大学所藏中国古籍，撰写书目。
+- title_en: Editing Huangming Zhengji Huibian
+  title_zh: 《皇明政纪汇编》整理项目
+  category_en: Global Chinese Ancient Books Union Project · National cultural initiative
+  category_zh: 国家重点文化工程“全球汉籍合璧工程”精华整理类项目
+  text_en: Added punctuation, proofread the text, and prepared annotations.
+  text_zh: 添加句读、校对内容并撰写注释。
+- title_en: Collation of the Commentaries and Subcommentaries on the Thirteen Classics
+  title_zh: “十三经注疏汇校”项目
+  category_en: Major project of Shandong University · Classics Collation Office
+  category_zh: 山东大学重大项目 · 山东大学校经处
+  text_en: Proofread Liji Zhushu and prepared textual collation notes.
+  text_zh: 参与《礼记注疏》校对，撰写校勘记。
+conferences:
+- year: 2025
+  title_en: 12th National Academic Forum for Doctoral Students in Chinese Studies
+  title_zh: 第十二届全国中文学科博士生学术论坛
+  host_en: Sun Yat-sen University
+  host_zh: 中山大学
+- year: 2025
+  title_en: Symposium on Chinese Classical Studies and the 46th Annual Meeting of the Chinese Society for Historical Documentation
+  title_zh: 中国经学与古典学研讨会暨中国历史文献研究会第46届年会
+  host_en: Shandong University, Jinan
+  host_zh: 山东大学，济南
+- year: 2024
+  title_en: 'International Symposium on Global Perspectives and Chinese Humanities: Reinterpreting Chinese Classics'
+  title_zh: “世界眼光与中国人文：中国经典再诠释”国际学术研讨会
+  host_en: University of Macau
+  host_zh: 澳门大学

@@ -1,0 +1,82 @@
+{% assign profile = site.data.homepage %}
+<section id="about" class="intro-section" aria-labelledby="about-title">
+  <p class="section-kicker" data-i18n="kicker">Literature · Texts · Digital Humanities</p>
+  <h1 id="about-title" data-i18n="about">About Me</h1>
+  <div data-language="en" lang="en"><p>{{ profile.about.introduction_en }}</p><p>{{ profile.about.research_en }}</p></div>
+  <div data-language="zh" lang="zh-CN" hidden><p>{{ profile.about.introduction_zh }}</p><p>{{ profile.about.research_zh }}</p></div>
+</section>
+
+<section id="research" class="content-section" aria-labelledby="research-title">
+  <div class="section-heading"><h2 id="research-title" data-i18n="research">Research Interests</h2></div>
+  <dl class="research-list">
+    {% for topic in profile.research %}
+    <div class="research-item">
+      <dt><span data-language="en" lang="en">{{ topic.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ topic.title_zh }}</span></dt>
+      <dd><span data-language="en" lang="en">{{ topic.text_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ topic.text_zh }}</span></dd>
+    </div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section id="publications" class="content-section" aria-labelledby="publications-title">
+  <div class="section-heading"><h2 id="publications-title" data-i18n="publications">Publications</h2></div>
+  <h3 class="publication-group-title" data-i18n="published">Published</h3>
+  <ul class="publication-list">
+    {% for paper in profile.published %}
+    <li data-publication-status="published">
+      <div class="publication-meta"><span class="publication-year">{% if paper.year %}{{ paper.year }}{% else %}<span data-i18n="published">Published</span>{% endif %}</span></div>
+      <h3><span data-language="en" lang="en">{{ paper.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ paper.title_zh }}</span></h3>
+      <p class="original-title" data-language="en" lang="zh-CN">{{ paper.title_zh }}</p>
+      <p data-language="en" lang="en"><em>{{ paper.journal_en }}</em>{% if paper.detail_en %} · {{ paper.detail_en }}{% endif %}</p>
+      <p data-language="zh" lang="zh-CN" hidden>{{ paper.journal_zh }}{% if paper.detail_zh %}，{{ paper.detail_zh }}{% endif %}。</p>
+    </li>
+    {% endfor %}
+  </ul>
+  <h3 class="publication-group-title submitted-group" data-i18n="underReview">Manuscripts Under Review</h3>
+  <ul class="publication-list">
+    {% for paper in profile.submitted %}
+    <li data-publication-status="submitted">
+      <div class="publication-meta"><span class="review-status" data-i18n="submitted">Under review</span></div>
+      <h3><span data-language="en" lang="en">{{ paper.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ paper.title_zh }}</span></h3>
+      <p class="original-title" data-language="en" lang="zh-CN">{{ paper.title_zh }}</p>
+      <p><span data-language="en" lang="en"><span data-i18n="submittedTo">Submitted to</span> <em>{{ paper.journal_en }}</em></span><span data-language="zh" lang="zh-CN" hidden>在投{{ paper.journal_zh }}。</span></p>
+      <div class="journal-indexing">
+        <span class="indexing-label" data-i18n="journalIndexing">Journal indexing:</span>
+        {% for index in paper.indexing %}<a class="indexing-badge" href="{{ index.url }}" target="_blank" rel="noopener noreferrer"><span data-language="en" lang="en">{{ index.en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ index.zh }}</span></a>{% endfor %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="projects" class="content-section" aria-labelledby="projects-title">
+  <div class="section-heading"><h2 id="projects-title" data-i18n="projects">Research Projects</h2></div>
+  <p class="section-note" data-i18n="projectNote">Contributions to textual collation, bibliographical description, and the editing of classical texts.</p>
+  <ul class="project-list">
+    {% for project in profile.projects %}
+    <li>
+      <h3><span data-language="en" lang="en">{{ project.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ project.title_zh }}</span></h3>
+      <p class="project-category"><span data-language="en" lang="en">{{ project.category_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ project.category_zh }}</span></p>
+      <p><span data-language="en" lang="en">{{ project.text_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ project.text_zh }}</span></p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="conferences" class="content-section" aria-labelledby="conferences-title">
+  <div class="section-heading"><h2 id="conferences-title" data-i18n="conferences">Conference Participation</h2></div>
+  <ul class="conference-list">
+    {% for conference in profile.conferences %}
+    <li><span class="conference-year">{{ conference.year }}</span><div><h3><span data-language="en" lang="en">{{ conference.title_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ conference.title_zh }}</span></h3><p><span data-language="en" lang="en">{{ conference.host_en }}</span><span data-language="zh" lang="zh-CN" hidden>{{ conference.host_zh }}</span></p></div></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="contact" class="content-section contact-section" aria-labelledby="contact-title">
+  <div class="section-heading"><h2 id="contact-title" data-i18n="contact">Contact</h2></div>
+  <p data-i18n="contactNote">I welcome conversations about related research.</p>
+  <div class="contact-links">
+    <a href="mailto:YC47710@um.edu.mo"><span data-i18n="universityEmail">University email</span>YC47710@um.edu.mo</a>
+    <a href="mailto:bwqedu@163.com"><span data-i18n="personalEmail">Personal email</span>bwqedu@163.com</a>
+  </div>
+</section>

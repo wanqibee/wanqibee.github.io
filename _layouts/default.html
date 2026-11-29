@@ -1,23 +1,24 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'zh-CN' }}">
+<html lang="en">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
   <body>
-    <a class="skip-link" href="#main">跳至正文</a>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
     {% include masthead.html %}
     <main id="main" class="site-main">
-      <aside class="profile-sidebar" aria-label="个人信息">
+      <aside class="profile-sidebar" aria-label="Profile" data-i18n-aria="profileLabel">
         {% include author-profile.html %}
       </aside>
       <article class="page-content">
         {{ content }}
         <footer class="page-footer">
-          <span>© {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
-          <span>基于 <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">AcadHomepage</a></span>
+          <span>© {{ site.time | date: '%Y' }} <span data-i18n="name">Wanqi Bi</span></span>
+          <span><span data-i18n="builtWith">Built with</span> <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">AcadHomepage</a></span>
         </footer>
       </article>
     </main>
+    <script src="{{ '/assets/js/language.js' | relative_url }}" defer></script>
   </body>
 </html>

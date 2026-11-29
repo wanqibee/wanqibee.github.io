@@ -1,11 +1,15 @@
 <div class="author-profile" itemscope itemtype="https://schema.org/Person">
-  <img class="profile-photo" src="{{ site.author.avatar | relative_url }}" width="244" height="244" alt="毕婉琪的个人照片" itemprop="image">
+  <img class="profile-photo" src="{{ site.author.avatar | relative_url }}" width="244" height="244" alt="Portrait of Wanqi Bi" data-i18n-alt="portrait" itemprop="image">
   <div class="profile-details">
-    <p class="profile-name" itemprop="name">{{ site.author.name }}</p>
-    <p class="profile-role">{{ site.author.bio }}</p>
-    <p class="profile-interests">数字人文<br>两汉文学与文献学<br>书籍史与书籍文学</p>
+    <p class="profile-name" itemprop="name" data-i18n="name">Wanqi Bi</p>
+    <p class="profile-role" data-i18n="role">PhD Student</p>
+    <div class="profile-interests">
+      <p data-i18n="digitalHumanities">Digital Humanities</p>
+      <p data-i18n="hanStudies">Han Literature &amp; Philology</p>
+      <p data-i18n="bookStudies">Book History &amp; Literature</p>
+    </div>
     <div class="profile-contact">
-      <span class="contact-label">电子邮箱</span>
+      <span class="contact-label" data-i18n="email">Email</span>
       <a href="mailto:{{ site.author.email }}" itemprop="email">{{ site.author.email }}</a>
       <a href="mailto:{{ site.author.secondary_email }}" itemprop="email">{{ site.author.secondary_email }}</a>
     </div>

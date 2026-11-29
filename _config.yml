@@ -1,52 +1,54 @@
-title: "毕婉琪 · 学术主页"
-description: "毕婉琪，澳门大学人文学院中国语言文学系博士研究生。研究方向为数字人文、两汉文学与文献学、书籍史与书籍文学。"
-url: "https://bbbbbbeee.github.io"
-baseurl: "/wanqibee.github.io"
-repository: "BBBbbbeee/wanqibee.github.io"
-lang: "zh-CN"
-timezone: "Asia/Shanghai"
+title: Wanqi Bi | Academic Homepage
+description: 'Wanqi Bi is a PhD student in Chinese Language and Literature at the University of Macau. Research: digital humanities, Han literature and philology, book history and literature.'
+url: https://wanqibee.github.io
+baseurl: ''
+repository: wanqibee/wanqibee.github.io
+lang: en
+timezone: Asia/Shanghai
 author:
-  name: "毕婉琪"
-  avatar: "/images/wanqi-bi.jpeg"
-  bio: "博士研究生"
-  email: "YC47710@um.edu.mo"
-  secondary_email: "bwqedu@163.com"
+  name: Wanqi Bi
+  avatar: /images/wanqi-bi.jpeg
+  bio: PhD Student
+  email: YC47710@um.edu.mo
+  secondary_email: bwqedu@163.com
+  name_zh: 毕婉琪
 google_scholar_stats_use_cdn: false
 include:
-  - _pages
-  - files
+- _pages
+- files
 exclude:
-  - docs
-  - google_scholar_crawler
-  - Gemfile
-  - Gemfile.lock
-  - README.md
-  - run_server.sh
-  - node_modules
-  - vendor
-  - tmp
-  - output
-  - dist
-  - .openai
-  - package.json
-  - package-lock.json
-  - .github
-encoding: "utf-8"
+- docs
+- google_scholar_crawler
+- Gemfile
+- Gemfile.lock
+- README.md
+- run_server.sh
+- node_modules
+- vendor
+- tmp
+- output
+- dist
+- .openai
+- package.json
+- package-lock.json
+- .github
+encoding: utf-8
 markdown: kramdown
 highlighter: rouge
 kramdown:
   input: GFM
   hard_wrap: false
 defaults:
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: default
-      author_profile: true
+- scope:
+    path: ''
+    type: pages
+  values:
+    layout: default
+    author_profile: true
 sass:
   sass_dir: _sass
   style: compressed
 plugins:
-  - jekyll-sitemap
-  - jekyll-redirect-from
+- jekyll-sitemap
+- jekyll-redirect-from
+description_zh: 毕婉琪，澳门大学人文学院中国语言文学系博士研究生。研究方向为数字人文、两汉文学与文献学、书籍史与书籍文学。
